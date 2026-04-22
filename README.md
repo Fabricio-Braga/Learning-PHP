@@ -1,2 +1,3 @@
-# Learning-PHP
-This repository will contain one of my first projects using PHP, HTML, and CSS. It’s very basic, with a focus on learning.
+For this project, I built a small website using PHP, HTML, and CSS with Bootstrap. This is another one of my academic projects, with a focus on learning string manipulation, control structures, and, of course, PHP syntax.
+
+Note: You’ll need a local web server to run this project because it uses PHP. Comments in Portuguese.
